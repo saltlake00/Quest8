@@ -164,6 +164,7 @@ void ASpartaGameState::UpdateHUD()
 	if (APlayerController* PlayerController = GetWorld()->GetFirstPlayerController())
 	{
 		ASpartaPlayerController* SpartaPlayerController = Cast<ASpartaPlayerController>(PlayerController);
+		if (SpartaPlayerController)
 		{
 			if (UUserWidget* HUDWidget = SpartaPlayerController->GetHUDWidget())
 			{
